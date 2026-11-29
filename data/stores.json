@@ -1,9 +1,9 @@
 {
-"generated": "2026-11-28",
+"generated": "2026-11-29",
 "sources": {
-"emart": "2026-11-28",
-"costco": "2026-11-28",
-"homeplus": "2026-11-28",
+"emart": "2026-11-29",
+"costco": "2026-11-29",
+"homeplus": "2026-11-29",
 "lottemart": "2026-11-18"
 },
 "brands": {
@@ -13251,7 +13251,6 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2026-11-28",
 "2026-12-11"
 ],
 "holiday_note": "",
@@ -13273,7 +13272,6 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2026-11-28",
 "2026-12-11"
 ],
 "holiday_note": "",
@@ -13295,7 +13293,6 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2026-11-28",
 "2026-12-11"
 ],
 "holiday_note": "",
@@ -13316,9 +13313,7 @@
 "parking": "총 29대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [
-"2026-11-28"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13337,9 +13332,7 @@
 "parking": "총 32대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [
-"2026-11-28"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13358,9 +13351,7 @@
 "parking": "총 0대",
 "hours": "10:30~21:00",
 "closure_rule": "",
-"closures": [
-"2026-11-28"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13379,9 +13370,7 @@
 "parking": "총 18대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [
-"2026-11-28"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -14775,10 +14764,10 @@
 "phone": "064-731-8114",
 "parking": "",
 "hours": "10:00~22:00",
-"closure_rule": "11/28(토), 12/11(금)",
+"closure_rule": "12/11(금), 12/26(토)",
 "closures": [
-"2026-11-28",
-"2026-12-11"
+"2026-12-11",
+"2026-12-26"
 ],
 "holiday_note": "",
 "detail": true,
