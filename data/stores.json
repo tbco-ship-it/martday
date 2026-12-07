@@ -1,9 +1,9 @@
 {
-"generated": "2026-12-06",
+"generated": "2026-12-07",
 "sources": {
-"emart": "2026-12-06",
-"costco": "2026-12-06",
-"homeplus": "2026-12-06",
+"emart": "2026-12-07",
+"costco": "2026-12-07",
+"homeplus": "2026-12-07",
 "lottemart": "2026-11-18"
 },
 "brands": {
@@ -10918,7 +10918,6 @@
 "hours": "10:00~20:00",
 "closure_rule": "",
 "closures": [
-"2026-12-06",
 "2026-12-20"
 ],
 "holiday_note": "",
@@ -14696,7 +14695,8 @@
 "closure_rule": "",
 "closures": [
 "2026-12-09",
-"2026-12-23"
+"2026-12-23",
+"2027-01-13"
 ],
 "holiday_note": "",
 "detail": true,
@@ -14849,7 +14849,6 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2026-12-06",
 "2026-12-20"
 ],
 "holiday_note": "",
