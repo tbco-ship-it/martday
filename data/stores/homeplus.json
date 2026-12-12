@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "stores": [
   {
    "brand": "homeplus",
@@ -834,14 +834,12 @@
    "lng": 126.56,
    "phone": "064-731-8114",
    "hours": "10:00~22:00",
-   "closure_rule": "12/11(금), 12/26(토)",
+   "closure_rule": "12/26(토)",
    "closures": [
-    "12/11",
     "12/26"
    ],
    "holiday_note": "",
    "holiday_days": [
-    11,
     26
    ]
   },
