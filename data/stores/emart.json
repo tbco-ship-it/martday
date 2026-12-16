@@ -716,7 +716,7 @@
    "phone": "02-380-5060",
    "parking": "총 0대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-11-30"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -784,7 +784,7 @@
    "phone": "02-380-5060",
    "parking": "총 45대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -818,7 +818,7 @@
    "phone": "02-380-5060",
    "parking": "총 0대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -852,7 +852,7 @@
    "phone": "02-380-5060",
    "parking": "총 100대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -937,7 +937,7 @@
    "phone": "02-380-5060",
    "parking": "총 43대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -971,7 +971,7 @@
    "phone": "02-380-5060",
    "parking": "총 150대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -1073,7 +1073,7 @@
    "phone": "02-380-5060",
    "parking": "총 90대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -1124,7 +1124,7 @@
    "phone": "02-380-5060",
    "parking": "총 20대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -1362,7 +1362,7 @@
    "phone": "02-380-5060",
    "parking": "총 34대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -1394,7 +1394,7 @@
    "phone": "02-6951-3883",
    "parking": "총 67대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -1411,7 +1411,7 @@
    "phone": "02-380-5060",
    "parking": "총 460대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -1615,7 +1615,7 @@
    "phone": "02-380-5060",
    "parking": "총 88대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -1819,7 +1819,7 @@
    "phone": "02-380-5060",
    "parking": "총 9대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -2442,7 +2442,7 @@
    "phone": "02-380-5060",
    "parking": "총 25대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -2459,7 +2459,7 @@
    "phone": "02-380-5060",
    "parking": "총 80대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -2476,7 +2476,7 @@
    "phone": "02-380-5060",
    "parking": "총 640대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -2493,7 +2493,7 @@
    "phone": "02-380-5060",
    "parking": "총 150대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -2871,6 +2871,28 @@
   },
   {
    "brand": "starfield",
+   "id": "1112",
+   "name": "스타필드 마켓 광명점",
+   "area": "경기",
+   "holiday_days": [
+    "27"
+   ],
+   "hours": "10:00~23:00",
+   "closure_rule": "",
+   "closures_raw": "12/27(일), 1/10(일)",
+   "closures": [
+    "12/27",
+    "1/10"
+   ],
+   "phone": "02-6918-1234",
+   "parking": "총 767대",
+   "address": "경기도 광명시 소하로 97",
+   "address_lot": "경기도 광명시 소하로 97",
+   "lat": 37.4467216,
+   "lng": 126.8845978
+  },
+  {
+   "brand": "starfield",
    "id": "1085",
    "name": "스타필드 마켓 동탄점",
    "area": "경기",
@@ -3000,28 +3022,6 @@
    "address_lot": "경기도 수원시 광교로 191(이의동)",
    "lat": 37.2961928,
    "lng": 127.0465333
-  },
-  {
-   "brand": "emart",
-   "id": "1112",
-   "name": "이마트 광명소하점",
-   "area": "경기",
-   "holiday_days": [
-    "27"
-   ],
-   "hours": "10:00~23:00",
-   "closure_rule": "",
-   "closures_raw": "12/27(일), 1/10(일)",
-   "closures": [
-    "12/27",
-    "1/10"
-   ],
-   "phone": "02-6918-1234",
-   "parking": "총 773대",
-   "address": "경기도 광명시 소하로 97",
-   "address_lot": "경기도 광명시 소하로 97",
-   "lat": 37.4467216,
-   "lng": 126.8845978
   },
   {
    "brand": "emart",
@@ -4238,7 +4238,7 @@
    "phone": "02-380-5060",
    "parking": "총 15대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4353,7 +4353,7 @@
    "phone": "02-380-5060",
    "parking": "총 66대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4453,7 +4453,7 @@
    "phone": "031-523-3744",
    "parking": "총 20대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4504,7 +4504,7 @@
    "phone": "02-380-5060",
    "parking": "총 18대",
    "hours": "09:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4589,7 +4589,7 @@
    "phone": "02-380-5060",
    "parking": "총 186대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4672,7 +4672,7 @@
    "phone": "02-380-5060",
    "parking": "총 500대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4689,7 +4689,7 @@
    "phone": "02-380-5060",
    "parking": "총 650대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4706,7 +4706,7 @@
    "phone": "02-380-5060",
    "parking": "총 0대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4823,7 +4823,7 @@
    "phone": "02-380-5060",
    "parking": "총 6대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-11-30"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -4857,7 +4857,7 @@
    "phone": "02-380-5060",
    "parking": "총 700대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5027,7 +5027,7 @@
    "phone": "02-380-5060",
    "parking": "총 20대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5044,7 +5044,7 @@
    "phone": "02-380-5060",
    "parking": "총 20대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5146,7 +5146,7 @@
    "phone": "02-380-5060",
    "parking": "총 60대",
    "hours": "09:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5161,7 +5161,7 @@
    "phone": "02-380-5060",
    "parking": "총 15대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5195,7 +5195,7 @@
    "phone": "02-380-5060",
    "parking": "총 20대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5212,7 +5212,7 @@
    "phone": "02-380-5060",
    "parking": "총 15대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5365,7 +5365,7 @@
    "phone": "02-380-5060",
    "parking": "총 30대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5535,7 +5535,7 @@
    "phone": "02-380-5060",
    "parking": "총 12대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -5569,7 +5569,7 @@
    "phone": "02-380-5060",
    "parking": "총 40대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -7622,7 +7622,7 @@
    "phone": "042-710-5119",
    "parking": "총 4대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-11-30"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -7950,7 +7950,7 @@
    "phone": "02-380-5060",
    "parking": "총 45대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -8257,7 +8257,7 @@
    "phone": "02-380-5060",
    "parking": "총 10대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -8274,7 +8274,7 @@
    "phone": "02-380-5060",
    "parking": "총 30대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -8359,7 +8359,7 @@
    "phone": "02-380-5060",
    "parking": "총 50대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -8393,7 +8393,7 @@
    "phone": "02-380-5060",
    "parking": "총 10대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-11-29"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "nobrand",
@@ -8785,7 +8785,7 @@
    "phone": "02-380-5060",
    "parking": "총 30대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -8802,7 +8802,7 @@
    "phone": "02-380-5060",
    "parking": "총 38대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -8836,7 +8836,7 @@
    "phone": "02-380-5060",
    "parking": "총 6대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -9228,7 +9228,7 @@
    "phone": "02-380-5060",
    "parking": "총 16대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -9625,7 +9625,7 @@
    "phone": "02-380-5060",
    "parking": "총 40대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -9642,7 +9642,7 @@
    "phone": "02-380-5060",
    "parking": "총 20대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -9761,7 +9761,7 @@
    "phone": "02-380-5060",
    "parking": "총 120대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "nobrand",
@@ -10282,7 +10282,7 @@
    "phone": "02-380-5060",
    "parking": "총 10대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -10333,7 +10333,7 @@
    "phone": "02-380-5060",
    "parking": "총 10대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -10848,7 +10848,7 @@
    "phone": "02-380-5060",
    "parking": "총 4대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -10865,7 +10865,7 @@
    "phone": "02-380-5060",
    "parking": "총 20대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -10880,7 +10880,7 @@
    "phone": "02-380-5060",
    "parking": "총 8대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "nobrand",
@@ -11223,7 +11223,7 @@
    "phone": "02-380-5060",
    "parking": "총 10대",
    "hours": "09:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -11257,7 +11257,7 @@
    "phone": "02-380-5060",
    "parking": "총 4대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -11274,7 +11274,7 @@
    "phone": "02-380-5060",
    "parking": "총 0대",
    "hours": "08:00~23:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -11593,7 +11593,7 @@
    "phone": "02-380-5060",
    "parking": "총 38대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-11-29"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -11749,7 +11749,7 @@
    "phone": "02-380-5060",
    "parking": "총 8대",
    "hours": "09:00~22:00",
-   "ssm_detail": "2026-12-01"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
@@ -12136,7 +12136,7 @@
    "phone": "02-380-5060",
    "parking": "총 28대",
    "hours": "10:00~23:00",
-   "ssm_detail": "2026-11-30"
+   "ssm_detail": "2026-12-16"
   },
   {
    "brand": "everyday",
