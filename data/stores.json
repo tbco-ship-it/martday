@@ -1,9 +1,9 @@
 {
-"generated": "2026-12-18",
+"generated": "2026-12-19",
 "sources": {
-"emart": "2026-12-18",
-"costco": "2026-12-18",
-"homeplus": "2026-12-18",
+"emart": "2026-12-19",
+"costco": "2026-12-19",
+"homeplus": "2026-12-19",
 "lottemart": "2026-11-18"
 },
 "brands": {
@@ -8511,6 +8511,27 @@
 "phone": "02-380-5111",
 "parking": "총 20대",
 "hours": "10:30~22:00",
+"closure_rule": "",
+"closures": [
+"2026-12-27"
+],
+"holiday_note": "",
+"detail": true,
+"state": "open",
+"state_note": ""
+},
+{
+"brand": "nobrand",
+"id": "3259",
+"name": "노브랜드 평택팽성점",
+"slug": "노브랜드-평택팽성점",
+"area": "경기",
+"address": "경기 평택시 팽성읍 안정로95번길 23 (안정리)1층",
+"lat": 36.9642334395564,
+"lng": 127.052963869465,
+"phone": "02-380-5111",
+"parking": "총 10대",
+"hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
 "2026-12-27"
