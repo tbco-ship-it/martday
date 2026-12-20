@@ -1,9 +1,9 @@
 {
-"generated": "2026-12-20",
+"generated": "2026-12-21",
 "sources": {
-"emart": "2026-12-20",
-"costco": "2026-12-20",
-"homeplus": "2026-12-20",
+"emart": "2026-12-21",
+"costco": "2026-12-21",
+"homeplus": "2026-12-21",
 "lottemart": "2026-11-18"
 },
 "brands": {
@@ -10535,9 +10535,7 @@
 "parking": "총 0대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [
-"2026-12-20"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -14338,9 +14336,7 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [
-"2026-12-20"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -14610,7 +14606,7 @@
 "address": "제주특별자치도 제주시 화삼로 17 (화북일동)1층",
 "lat": 33.5144376152952,
 "lng": 126.574866926284,
-"phone": "064-756-1401",
+"phone": "02-380-5111",
 "parking": "총 32대",
 "hours": "10:00~22:00",
 "closure_rule": "",
