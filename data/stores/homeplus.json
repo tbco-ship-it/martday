@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-23",
+ "fetched": "2026-12-24",
  "stores": [
   {
    "brand": "homeplus",
@@ -64,14 +64,10 @@
    "lng": 128.899,
    "phone": "033-649-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -238,14 +234,10 @@
    "lng": 128.364,
    "phone": "054-459-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -310,14 +302,10 @@
    "lng": 126.699,
    "phone": "031-999-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -329,14 +317,10 @@
    "lng": 126.724,
    "phone": "031-999-0000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -552,14 +536,10 @@
    "lng": 128.19,
    "phone": "054-559-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -624,14 +604,10 @@
    "lng": 126.614,
    "phone": "041-939-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -745,14 +721,10 @@
    "lng": 129.1681434,
    "phone": "033-571-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -847,14 +819,10 @@
    "lng": 126.9826404,
    "phone": "02-6948-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1063,14 +1031,10 @@
    "lng": 128.729567,
    "phone": "054-840-8300",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1173,14 +1137,10 @@
    "lng": 127.0645675,
    "phone": "031-8077-8800",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1192,14 +1152,10 @@
    "lng": 127.428,
    "phone": "043-249-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1249,14 +1205,10 @@
    "lng": 127.966789,
    "phone": "033-769-8700",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1325,14 +1277,10 @@
    "lng": 127.071,
    "phone": "031-850-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1608,14 +1556,10 @@
    "lng": 127.486,
    "phone": "043-259-2080",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1627,14 +1571,10 @@
    "lng": 127.442,
    "phone": "043-251-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1699,14 +1639,10 @@
    "lng": 126.785,
    "phone": "031-960-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
@@ -1733,14 +1669,10 @@
    "lng": 126.95,
    "phone": "031-470-8000",
    "hours": "10:00~22:00",
-   "closure_rule": "12/23(수)",
-   "closures": [
-    "12/23"
-   ],
+   "closure_rule": "",
+   "closures": [],
    "holiday_note": "",
-   "holiday_days": [
-    23
-   ]
+   "holiday_days": []
   },
   {
    "brand": "homeplus",
