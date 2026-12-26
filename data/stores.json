@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-26",
+"generated": "2026-12-27",
 "sources": {
-"emart": "2026-12-26",
-"costco": "2026-12-26",
+"emart": "2026-12-27",
+"costco": "2026-12-27",
 "homeplus": "2026-12-24",
 "lottemart": "2026-11-18"
 },
@@ -13593,7 +13593,7 @@
 "address": "전북특별자치도 군산시 지곡로 67",
 "lat": 35.9534038032488,
 "lng": 126.711040574924,
-"phone": "063-471-8857",
+"phone": "02-380-5111",
 "parking": "총 9대",
 "hours": "10:00~22:00",
 "closure_rule": "",
@@ -14194,7 +14194,6 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2026-12-26",
 "2027-01-08"
 ],
 "holiday_note": "",
@@ -14216,7 +14215,6 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2026-12-26",
 "2027-01-08"
 ],
 "holiday_note": "",
@@ -14238,7 +14236,6 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2026-12-26",
 "2027-01-08"
 ],
 "holiday_note": "",
@@ -14259,9 +14256,7 @@
 "parking": "총 29대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [
-"2026-12-26"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -14280,9 +14275,7 @@
 "parking": "총 32대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [
-"2026-12-26"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -14301,9 +14294,7 @@
 "parking": "총 0대",
 "hours": "10:30~21:00",
 "closure_rule": "",
-"closures": [
-"2026-12-26"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -14322,9 +14313,7 @@
 "parking": "총 18대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [
-"2026-12-26"
-],
+"closures": [],
 "holiday_note": "",
 "detail": true,
 "state": "open",
