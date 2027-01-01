@@ -1,8 +1,8 @@
 {
-"generated": "2026-12-31",
+"generated": "2027-01-01",
 "sources": {
-"emart": "2026-12-30",
-"costco": "2026-12-31",
+"emart": "2027-01-01",
+"costco": "2027-01-01",
 "homeplus": "2026-12-24",
 "lottemart": "2026-11-18"
 },
@@ -63,7 +63,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -84,7 +86,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "가든5점 둘째/넷째 일요일 휴점입니다.",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -105,7 +109,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -126,7 +131,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -147,7 +154,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -168,7 +177,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -189,7 +200,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -210,7 +223,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -231,7 +246,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -252,7 +269,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -273,7 +292,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -294,7 +314,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -315,7 +336,9 @@
 "hours": "10:00~22:30",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -336,7 +359,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -357,7 +381,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -378,7 +404,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -399,7 +427,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -420,7 +450,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -441,7 +473,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -462,7 +496,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -483,7 +519,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "매월 2째주,4째주 일요일 휴점",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -504,7 +541,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -525,7 +564,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -546,7 +587,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -567,7 +610,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "입점 매장(치과/동물병원/미용실 등)의 휴점일 및 영업시간은 해당 이마트 점포와 다를 수 있습니다.",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -588,7 +633,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -609,7 +655,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -630,7 +677,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -650,7 +699,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -669,7 +721,10 @@
 "parking": "총 6대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -688,7 +743,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -707,7 +765,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -726,7 +787,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -745,7 +809,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -764,7 +831,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -783,7 +853,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -802,7 +875,10 @@
 "parking": "총 600대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -821,7 +897,10 @@
 "parking": "총 45대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -840,7 +919,10 @@
 "parking": "총 75대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -859,7 +941,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -878,7 +963,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -897,7 +985,10 @@
 "parking": "총 100대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -916,7 +1007,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -935,7 +1029,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -954,7 +1051,10 @@
 "parking": "총 12대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -973,7 +1073,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -992,7 +1095,10 @@
 "parking": "총 43대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1011,7 +1117,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1030,7 +1139,10 @@
 "parking": "총 150대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1049,7 +1161,10 @@
 "parking": "총 4대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1068,7 +1183,10 @@
 "parking": "총 5대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1087,7 +1205,10 @@
 "parking": "총 148대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1106,7 +1227,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1125,7 +1249,10 @@
 "parking": "총 0대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1144,7 +1271,10 @@
 "parking": "총 90대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1163,7 +1293,10 @@
 "parking": "총 40대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1182,7 +1315,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1201,7 +1337,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1220,7 +1359,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1239,7 +1381,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1258,7 +1403,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1277,7 +1425,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1296,7 +1447,10 @@
 "parking": "총 3대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1315,7 +1469,10 @@
 "parking": "총 12대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1334,7 +1491,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1353,7 +1513,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1372,7 +1535,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1391,7 +1557,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1410,7 +1579,10 @@
 "parking": "총 0대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1429,7 +1601,10 @@
 "parking": "총 0대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1448,7 +1623,10 @@
 "parking": "총 0대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1467,7 +1645,10 @@
 "parking": "총 34대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1486,7 +1667,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1524,7 +1708,10 @@
 "parking": "총 460대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1543,7 +1730,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1562,7 +1752,10 @@
 "parking": "총 null대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1581,7 +1774,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1600,7 +1796,10 @@
 "parking": "총 54대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1619,7 +1818,10 @@
 "parking": "총 3대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1638,7 +1840,10 @@
 "parking": "총 30대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1657,7 +1862,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1676,7 +1884,10 @@
 "parking": "총 150대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1695,7 +1906,10 @@
 "parking": "총 18대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1714,7 +1928,10 @@
 "parking": "총 18대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1733,7 +1950,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1752,7 +1972,10 @@
 "parking": "총 88대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1771,7 +1994,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1790,7 +2016,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1809,7 +2038,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1828,7 +2060,10 @@
 "parking": "총 100대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1847,7 +2082,10 @@
 "parking": "총 null대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1866,7 +2104,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1885,7 +2126,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1904,7 +2148,10 @@
 "parking": "총 13대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1923,7 +2170,10 @@
 "parking": "총 12대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1942,7 +2192,10 @@
 "parking": "총 676대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1961,7 +2214,10 @@
 "parking": "총 23대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1980,7 +2236,10 @@
 "parking": "총 9대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -1999,7 +2258,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2018,7 +2280,10 @@
 "parking": "총 13대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2037,7 +2302,10 @@
 "parking": "총 48대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2056,7 +2324,10 @@
 "parking": "총 4대",
 "hours": "11:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2094,7 +2365,10 @@
 "parking": "총 122대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2113,7 +2387,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2132,7 +2409,10 @@
 "parking": "총 8대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2151,7 +2431,10 @@
 "parking": "총 70대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2170,7 +2453,10 @@
 "parking": "총 0대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2189,7 +2475,10 @@
 "parking": "총 2대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2208,7 +2497,10 @@
 "parking": "총 5대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2227,7 +2519,10 @@
 "parking": "총 0대",
 "hours": "10:30~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2246,7 +2541,10 @@
 "parking": "총 90대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2265,7 +2563,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2284,7 +2585,10 @@
 "parking": "총 0대",
 "hours": "10:30~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2303,7 +2607,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2322,7 +2629,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2341,7 +2651,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2360,7 +2673,10 @@
 "parking": "총 5대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2379,7 +2695,10 @@
 "parking": "총 123대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2398,7 +2717,10 @@
 "parking": "총 96대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2418,7 +2740,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -2439,7 +2763,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "운영시간: 10시 ~ 23시(2째, 4째주 일요일 의무휴점일 제외)",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -2460,7 +2785,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "매주 수요일 휴점(소비쿠폰 사용가능)",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -2481,7 +2808,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -2502,7 +2831,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -2523,7 +2854,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -2562,7 +2895,10 @@
 "parking": "총 11대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2581,7 +2917,10 @@
 "parking": "총 100대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2600,7 +2939,10 @@
 "parking": "총 8대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2638,7 +2980,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2657,7 +3002,10 @@
 "parking": "총 25대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2676,7 +3024,10 @@
 "parking": "총 80대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2695,7 +3046,10 @@
 "parking": "총 640대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2714,7 +3068,10 @@
 "parking": "총 150대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2733,7 +3090,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2752,7 +3112,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2771,7 +3134,10 @@
 "parking": "총 63대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2790,7 +3156,10 @@
 "parking": "총 23대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2809,7 +3178,10 @@
 "parking": "총 8대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2828,7 +3200,10 @@
 "parking": "총 7대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2847,7 +3222,10 @@
 "parking": "총 879대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2866,7 +3244,10 @@
 "parking": "총 10대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2885,7 +3266,10 @@
 "parking": "총 15대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2904,7 +3288,10 @@
 "parking": "총 3대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2923,7 +3310,10 @@
 "parking": "총 131대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2942,7 +3332,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2961,7 +3354,10 @@
 "parking": "총 38대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2980,7 +3376,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -2995,11 +3394,14 @@
 "address": "인천 연수구 신송로 165-14 (송도동, 더 파라곤)1층",
 "lat": 37.3974040889539,
 "lng": 126.647319505774,
-"phone": "032-858-7820",
+"phone": "02-380-5111",
 "parking": "총 4대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -3018,7 +3420,10 @@
 "parking": "총 23대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -3037,7 +3442,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -3056,7 +3464,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -3075,7 +3486,10 @@
 "parking": "총 337대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -3094,7 +3508,10 @@
 "parking": "총 7대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -3113,7 +3530,10 @@
 "parking": "총 330대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -3132,7 +3552,10 @@
 "parking": "총 0대",
 "hours": "10:30~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -3152,7 +3575,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3173,7 +3597,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3194,7 +3619,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3215,7 +3642,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3236,7 +3665,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3257,7 +3688,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3278,7 +3710,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3299,7 +3732,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3320,7 +3754,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3341,7 +3777,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3362,7 +3799,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3383,7 +3822,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3404,7 +3844,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3425,7 +3867,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3446,7 +3890,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3467,7 +3913,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3488,7 +3935,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3509,7 +3958,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3530,7 +3981,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3551,7 +4003,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3572,7 +4026,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3593,7 +4048,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3614,7 +4071,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3635,7 +4094,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-10"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3656,7 +4117,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3677,7 +4140,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-10"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3698,7 +4163,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3719,7 +4185,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "이마트 의왕점은 둘째 넷째주 수요일 휴점합니다",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3740,7 +4207,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "12/2(수) 휴점",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3761,7 +4230,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3782,7 +4252,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3803,7 +4275,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "운영시간:06시~23시(2,4째주 의무휴점일 제외)",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3824,7 +4298,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3845,7 +4320,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3866,7 +4342,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3887,7 +4365,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3908,7 +4387,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3929,7 +4410,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3950,7 +4433,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3971,7 +4456,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -3992,7 +4479,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "휴점일은 지자체 상황에 따라 변동될 수 있습니다.",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4013,7 +4501,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4034,7 +4523,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "매월 둘째, 넷째 일요일은 의무휴점 입니다.",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4055,7 +4545,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4076,7 +4568,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4097,7 +4591,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4118,7 +4614,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-10"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4139,7 +4637,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4160,7 +4659,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "입점 매장(치과/동물병원/미용실 등)의 휴점일 및 영업시간은 해당 이마트 점포와 다를 수 있습니다.",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4181,7 +4682,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4202,7 +4705,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4223,7 +4728,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4244,7 +4751,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4265,7 +4774,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4286,7 +4796,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4307,7 +4819,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4328,7 +4842,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -4348,7 +4864,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4367,7 +4886,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4386,7 +4908,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4405,7 +4930,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4424,7 +4952,10 @@
 "parking": "총 5대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4443,7 +4974,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4462,7 +4996,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4481,7 +5018,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4519,7 +5059,10 @@
 "parking": "총 0대",
 "hours": "09:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4538,7 +5081,10 @@
 "parking": "총 25대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4557,7 +5103,10 @@
 "parking": "총 4대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4595,7 +5144,10 @@
 "parking": "총 66대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4614,7 +5166,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4633,7 +5188,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4671,7 +5229,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4690,7 +5251,10 @@
 "parking": "총 14대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4728,7 +5292,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4747,7 +5314,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4766,7 +5336,10 @@
 "parking": "총 18대",
 "hours": "09:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4785,7 +5358,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4804,7 +5380,10 @@
 "parking": "총 13대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4823,7 +5402,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4842,7 +5424,10 @@
 "parking": "총 55대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4861,7 +5446,10 @@
 "parking": "총 186대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4880,7 +5468,10 @@
 "parking": "총 65대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4918,7 +5509,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4937,7 +5531,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4956,7 +5553,10 @@
 "parking": "총 500대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4975,7 +5575,10 @@
 "parking": "총 650대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -4994,7 +5597,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5013,7 +5619,10 @@
 "parking": "총 22대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5032,7 +5641,10 @@
 "parking": "총 25대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5070,7 +5682,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5089,7 +5704,10 @@
 "parking": "총 8대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5108,7 +5726,10 @@
 "parking": "총 160대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5127,7 +5748,10 @@
 "parking": "총 6대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5146,7 +5770,10 @@
 "parking": "총 150대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5165,7 +5792,10 @@
 "parking": "총 700대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5184,7 +5814,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5203,7 +5836,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5222,7 +5858,10 @@
 "parking": "총 13대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5241,7 +5880,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5260,7 +5902,10 @@
 "parking": "총 24대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5279,7 +5924,10 @@
 "parking": "총 16대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5298,7 +5946,10 @@
 "parking": "총 45대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5317,7 +5968,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5336,7 +5990,10 @@
 "parking": "총 5대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5355,7 +6012,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5374,7 +6034,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5393,7 +6056,10 @@
 "parking": "총 8대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5412,7 +6078,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5431,7 +6100,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5450,7 +6122,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5469,7 +6144,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5488,7 +6166,10 @@
 "parking": "총 60대",
 "hours": "09:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5526,7 +6207,10 @@
 "parking": "총 8대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5545,7 +6229,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5564,7 +6251,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5583,7 +6273,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5602,7 +6295,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5621,7 +6317,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5640,7 +6339,10 @@
 "parking": "총 158대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5659,7 +6361,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5678,7 +6383,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5697,7 +6405,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5716,7 +6427,10 @@
 "parking": "총 6대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5735,7 +6449,10 @@
 "parking": "총 30대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5754,7 +6471,10 @@
 "parking": "총 75대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5773,7 +6493,10 @@
 "parking": "총 65대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5792,7 +6515,10 @@
 "parking": "총 48대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5811,7 +6537,10 @@
 "parking": "총 11대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5830,7 +6559,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5849,7 +6581,10 @@
 "parking": "총 25대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5868,7 +6603,10 @@
 "parking": "총 500대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5887,7 +6625,10 @@
 "parking": "총 42대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5906,7 +6647,10 @@
 "parking": "총 57대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5925,7 +6669,10 @@
 "parking": "총 12대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5944,7 +6691,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5963,7 +6713,10 @@
 "parking": "총 40대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -5982,7 +6735,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6001,7 +6757,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6020,7 +6779,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6039,7 +6801,10 @@
 "parking": "총 15대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6058,7 +6823,10 @@
 "parking": "총 1000대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6077,7 +6845,9 @@
 "parking": "총 0대",
 "hours": "10:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-12"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6096,7 +6866,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6115,7 +6888,10 @@
 "parking": "총 3대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6134,7 +6910,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6153,7 +6932,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6172,7 +6954,10 @@
 "parking": "총 17대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6191,7 +6976,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6210,7 +6998,10 @@
 "parking": "총 0대",
 "hours": "10:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6229,7 +7020,10 @@
 "parking": "총 80대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6248,7 +7042,10 @@
 "parking": "총 25대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6267,7 +7064,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6286,7 +7086,10 @@
 "parking": "총 360대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6305,7 +7108,10 @@
 "parking": "총 851대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6324,7 +7130,10 @@
 "parking": "총 714대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6343,7 +7152,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6362,7 +7174,10 @@
 "parking": "총 40대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6381,7 +7196,10 @@
 "parking": "총 7대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6400,7 +7218,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6419,7 +7240,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6438,7 +7262,10 @@
 "parking": "총 180대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6457,7 +7284,10 @@
 "parking": "총 70대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6476,7 +7306,10 @@
 "parking": "총 60대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6495,7 +7328,10 @@
 "parking": "총 8대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6514,7 +7350,10 @@
 "parking": "총 14대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6533,7 +7372,10 @@
 "parking": "총 4대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6552,7 +7394,10 @@
 "parking": "총 27대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6571,7 +7416,10 @@
 "parking": "총 100대",
 "hours": "10:30~21:30",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6590,7 +7438,10 @@
 "parking": "총 25대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6609,7 +7460,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6628,7 +7482,10 @@
 "parking": "총 null대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6647,7 +7504,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6666,7 +7526,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6685,7 +7548,10 @@
 "parking": "총 78대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6704,7 +7570,10 @@
 "parking": "총 8대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6723,7 +7592,10 @@
 "parking": "총 29대",
 "hours": "10:30~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6742,7 +7614,10 @@
 "parking": "총 705대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6761,7 +7636,10 @@
 "parking": "총 8대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6780,7 +7658,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6799,7 +7680,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6818,7 +7702,10 @@
 "parking": "총 25대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6837,7 +7724,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6856,7 +7746,10 @@
 "parking": "총 null대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6875,7 +7768,10 @@
 "parking": "총 49대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6894,7 +7790,10 @@
 "parking": "총 27대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6913,7 +7812,10 @@
 "parking": "총 6200대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6932,7 +7834,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6947,11 +7852,14 @@
 "address": "경기 시흥시 능곡군자1길 35 (군자동)1층",
 "lat": 37.3671322864098,
 "lng": 126.80717546092,
-"phone": "031-313-0316",
+"phone": "02-380-5111",
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6970,7 +7878,10 @@
 "parking": "총 18대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -6989,7 +7900,10 @@
 "parking": "총 2000대",
 "hours": "10:30~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7008,7 +7922,10 @@
 "parking": "총 16대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7027,7 +7944,10 @@
 "parking": "총 0대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7046,7 +7966,10 @@
 "parking": "총 10대",
 "hours": "10:30~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7065,7 +7988,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7084,7 +8010,10 @@
 "parking": "총 80대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7103,7 +8032,10 @@
 "parking": "총 15대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7122,7 +8054,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7141,7 +8076,10 @@
 "parking": "총 15대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7160,7 +8098,10 @@
 "parking": "총 18대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7179,7 +8120,10 @@
 "parking": "총 20대",
 "hours": "10:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7198,7 +8142,10 @@
 "parking": "총 35대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7217,7 +8164,10 @@
 "parking": "총 70대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7232,11 +8182,14 @@
 "address": "경기 용인시 처인구 경안천로256번길 103 (고림동)",
 "lat": 37.2501596850726,
 "lng": 127.231270128988,
-"phone": "031-322-9192",
+"phone": "02-380-5111",
 "parking": "총 100대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7255,7 +8208,10 @@
 "parking": "총 6대",
 "hours": "10:30~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7274,7 +8230,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7293,7 +8252,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7312,7 +8274,10 @@
 "parking": "총 8대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7331,7 +8296,10 @@
 "parking": "총 6대",
 "hours": "10:30~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7350,7 +8318,10 @@
 "parking": "총 6대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7369,7 +8340,10 @@
 "parking": "총 843대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7388,7 +8362,10 @@
 "parking": "총 16대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7407,7 +8384,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7426,7 +8406,10 @@
 "parking": "총 357대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7445,7 +8428,10 @@
 "parking": "총 12대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7464,7 +8450,10 @@
 "parking": "총 3대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7483,7 +8472,10 @@
 "parking": "총 12대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7502,7 +8494,10 @@
 "parking": "총 25대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7521,7 +8516,10 @@
 "parking": "총 3대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7540,7 +8538,10 @@
 "parking": "총 1366대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7555,11 +8556,14 @@
 "address": "경기 고양시 일산서구 대산로 140 (주엽동, 문촌마을3단지)상가 1층",
 "lat": 37.6753108180968,
 "lng": 126.762418397751,
-"phone": "031-919-4095",
+"phone": "02-380-5111",
 "parking": "총 null대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7578,7 +8582,10 @@
 "parking": "총 5대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7597,7 +8604,10 @@
 "parking": "총 0대",
 "hours": "10:30~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7612,11 +8622,14 @@
 "address": "경기 파주시 경의로 10561층",
 "lat": 37.7117492400999,
 "lng": 126.759548615966,
-"phone": "031-949-8716",
+"phone": "02-380-5111",
 "parking": "총 100대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7635,7 +8648,10 @@
 "parking": "총 5대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7654,7 +8670,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7673,7 +8692,10 @@
 "parking": "총 6대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7692,7 +8714,10 @@
 "parking": "총 3대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7711,7 +8736,10 @@
 "parking": "총 3대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7730,7 +8758,10 @@
 "parking": "총 7대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7749,7 +8780,10 @@
 "parking": "총 16대",
 "hours": "10:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7768,7 +8802,10 @@
 "parking": "총 0대",
 "hours": "10:30~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7787,7 +8824,10 @@
 "parking": "총 6대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7806,7 +8846,10 @@
 "parking": "총 240대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7825,7 +8868,10 @@
 "parking": "총 20대",
 "hours": "10:30~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7844,7 +8890,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7863,7 +8912,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7882,7 +8934,10 @@
 "parking": "총 56대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7901,7 +8956,10 @@
 "parking": "총 42대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7920,7 +8978,10 @@
 "parking": "총 60대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7939,7 +9000,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7958,7 +9022,10 @@
 "parking": "총 80대",
 "hours": "10:30~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7977,7 +9044,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -7996,7 +9066,10 @@
 "parking": "총 15대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8015,7 +9088,10 @@
 "parking": "총 200대",
 "hours": "10:00~22:30",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8034,7 +9110,10 @@
 "parking": "총 12대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8053,7 +9132,10 @@
 "parking": "총 6대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8130,7 +9212,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8151,7 +9235,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8172,7 +9257,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8192,7 +9279,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8211,7 +9301,10 @@
 "parking": "총 120대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8230,7 +9323,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8249,7 +9345,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8268,7 +9367,10 @@
 "parking": "총 4대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8287,7 +9389,10 @@
 "parking": "총 18대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8306,7 +9411,10 @@
 "parking": "총 23대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8325,7 +9433,10 @@
 "parking": "총 12대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8344,7 +9455,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8363,7 +9477,10 @@
 "parking": "총 22대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8382,7 +9499,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8401,7 +9521,10 @@
 "parking": "총 20대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8420,7 +9543,10 @@
 "parking": "총 64대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8439,7 +9565,10 @@
 "parking": "총 4대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8458,7 +9587,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8477,7 +9609,10 @@
 "parking": "총 36대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8496,7 +9631,10 @@
 "parking": "총 0대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8515,7 +9653,10 @@
 "parking": "총 40대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8534,7 +9675,10 @@
 "parking": "총 5대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8553,7 +9697,10 @@
 "parking": "총 3대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8572,7 +9719,10 @@
 "parking": "총 7대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8592,7 +9742,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "주말/공휴일17:00 종료 ※수요일 휴점(고유가지원금 사용가능)",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8612,7 +9764,10 @@
 "parking": "총 30대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8631,7 +9786,10 @@
 "parking": "총 45대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8669,7 +9827,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8688,7 +9849,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8707,7 +9871,10 @@
 "parking": "총 117대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8726,7 +9893,10 @@
 "parking": "총 7대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8745,7 +9915,10 @@
 "parking": "총 67대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8764,7 +9937,10 @@
 "parking": "총 57대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8783,7 +9959,10 @@
 "parking": "총 70대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8803,7 +9982,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8824,7 +10005,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8845,7 +10027,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8866,7 +10049,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8887,7 +10072,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8908,7 +10095,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8929,7 +10117,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -8949,7 +10139,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8968,7 +10161,10 @@
 "parking": "총 30대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -8987,7 +10183,10 @@
 "parking": "총 16대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9006,7 +10205,10 @@
 "parking": "총 14대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9025,7 +10227,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9044,7 +10249,10 @@
 "parking": "총 64대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9063,7 +10271,10 @@
 "parking": "총 50대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9082,7 +10293,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9101,7 +10315,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9120,7 +10337,10 @@
 "parking": "총 7대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9139,7 +10359,10 @@
 "parking": "총 40대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9177,7 +10400,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9196,7 +10422,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9211,11 +10440,14 @@
 "address": "충남 아산시 배방읍 모산로 38-11 (공수리, 아산배방1단지 우방아이유쉘)16~120호",
 "lat": 36.7713936756569,
 "lng": 127.046208648754,
-"phone": "041-910-5679",
+"phone": "02-380-5111",
 "parking": "총 67대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9234,7 +10466,10 @@
 "parking": "총 0대",
 "hours": "11:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9253,7 +10488,10 @@
 "parking": "총 15대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9272,7 +10510,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9291,7 +10532,10 @@
 "parking": "총 12대",
 "hours": "11:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9310,7 +10554,10 @@
 "parking": "총 100대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9329,7 +10576,10 @@
 "parking": "총 20대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9348,7 +10598,10 @@
 "parking": "총 7대",
 "hours": "11:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9367,7 +10620,10 @@
 "parking": "총 152대",
 "hours": "11:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9386,7 +10642,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9405,7 +10664,10 @@
 "parking": "총 110대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9425,7 +10687,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9446,7 +10709,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9467,7 +10732,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9488,7 +10754,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-25",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9508,7 +10776,10 @@
 "parking": "총 28대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9527,7 +10798,10 @@
 "parking": "총 30대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9546,7 +10820,10 @@
 "parking": "총 38대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9565,7 +10842,10 @@
 "parking": "총 11대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9584,7 +10864,10 @@
 "parking": "총 6대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9603,7 +10886,10 @@
 "parking": "총 2대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9622,7 +10908,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9641,7 +10930,10 @@
 "parking": "총 7대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9656,11 +10948,14 @@
 "address": "충북 제천시 장락로 146노브랜드 제천장락점",
 "lat": 37.1547679950937,
 "lng": 128.226420779741,
-"phone": "043-644-7496",
+"phone": "02-380-5111",
 "parking": "총 53대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9679,7 +10974,10 @@
 "parking": "총 0대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-03",
+"2027-01-17"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9698,7 +10996,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9717,7 +11018,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9736,7 +11040,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9755,7 +11062,10 @@
 "parking": "총 12대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9774,7 +11084,10 @@
 "parking": "총 20대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9793,7 +11106,10 @@
 "parking": "총 62대",
 "hours": "10:30~21:30",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9812,7 +11128,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9832,7 +11151,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9853,7 +11174,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9874,7 +11196,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "토요일 13:00~19:00, 일요일/공휴일 휴점",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9895,7 +11218,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "매월 둘째, 넷째 월요일 휴점합니다",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9916,7 +11241,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "개인사정 휴점(26.12.16수~26.12.19토)",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9937,7 +11264,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9958,7 +11287,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -9978,7 +11309,10 @@
 "parking": "총 0대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -9997,7 +11331,10 @@
 "parking": "총 16대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10016,7 +11353,10 @@
 "parking": "총 45대",
 "hours": "09:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10031,11 +11371,14 @@
 "address": "대구 달성군 다사읍 달구벌대로 842-4 (죽곡리, 핀란디아)1층",
 "lat": 35.8603831355954,
 "lng": 128.461834000749,
-"phone": "053-588-1777",
+"phone": "02-380-5111",
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10054,7 +11397,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10073,7 +11419,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10092,7 +11441,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10111,7 +11463,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10130,7 +11485,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10149,7 +11507,10 @@
 "parking": "총 28대",
 "hours": "10:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10168,7 +11529,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10187,7 +11551,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10206,7 +11573,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10226,7 +11596,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10247,7 +11619,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10268,7 +11641,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10289,7 +11664,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10310,7 +11687,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10331,7 +11710,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10352,7 +11733,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10373,7 +11756,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10393,7 +11778,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10412,7 +11800,10 @@
 "parking": "총 40대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10431,7 +11822,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10450,7 +11844,10 @@
 "parking": "총 50대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10469,7 +11866,10 @@
 "parking": "총 62대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10488,7 +11888,10 @@
 "parking": "총 4대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10507,7 +11910,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10526,7 +11932,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10545,7 +11954,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10564,7 +11976,10 @@
 "parking": "총 120대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10583,7 +11998,10 @@
 "parking": "총 20대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10602,7 +12020,10 @@
 "parking": "총 20대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10621,7 +12042,10 @@
 "parking": "총 120대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10640,7 +12064,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10659,7 +12086,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10678,7 +12108,10 @@
 "parking": "총 21대",
 "hours": "10:00~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10697,7 +12130,10 @@
 "parking": "총 13대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10716,7 +12152,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10735,7 +12174,10 @@
 "parking": "총 8대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10754,7 +12196,10 @@
 "parking": "총 53대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10773,7 +12218,10 @@
 "parking": "총 40대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10792,7 +12240,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10811,7 +12262,10 @@
 "parking": "총 15대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10830,7 +12284,10 @@
 "parking": "총 100대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10849,7 +12306,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10868,7 +12328,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10887,7 +12350,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10906,7 +12372,10 @@
 "parking": "총 280대",
 "hours": "10:30~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -10926,7 +12395,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "주말, 공휴일 영업시간 / 매주 수요일 휴점[고유가지원금 사용가능]",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10947,7 +12417,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10968,7 +12440,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -10989,7 +12463,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -11010,7 +12486,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-10"
 ],
 "holiday_note": "",
 "detail": true,
@@ -11031,7 +12509,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -11052,7 +12531,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -11073,7 +12554,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -11094,7 +12577,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -11114,7 +12599,10 @@
 "parking": "총 10대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11133,7 +12621,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11152,7 +12643,10 @@
 "parking": "총 15대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11171,7 +12665,10 @@
 "parking": "총 10대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11190,7 +12687,10 @@
 "parking": "총 36대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11209,7 +12709,10 @@
 "parking": "총 40대",
 "hours": "09:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11228,7 +12731,10 @@
 "parking": "총 0대",
 "hours": "09:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11247,7 +12753,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11266,7 +12775,10 @@
 "parking": "총 80대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11285,7 +12797,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11304,7 +12819,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11323,7 +12841,10 @@
 "parking": "총 12대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11342,7 +12863,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11361,7 +12885,10 @@
 "parking": "총 5대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11376,11 +12903,14 @@
 "address": "경북 구미시 상모로 181층",
 "lat": 36.0883686735692,
 "lng": 128.352131974939,
-"phone": "054-463-8366",
+"phone": "02-380-5111",
 "parking": "총 23대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11399,7 +12929,10 @@
 "parking": "총 30대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11418,7 +12951,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11437,7 +12973,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11456,7 +12995,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11475,7 +13017,10 @@
 "parking": "총 8대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11494,7 +13039,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11513,7 +13061,10 @@
 "parking": "총 null대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11532,7 +13083,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11551,7 +13105,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11570,7 +13127,10 @@
 "parking": "총 30대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11589,7 +13149,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11608,7 +13171,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-12",
+"2027-01-26"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11627,7 +13193,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11646,7 +13215,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11665,7 +13237,10 @@
 "parking": "총 29대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11684,7 +13259,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11703,7 +13281,10 @@
 "parking": "총 5대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-12",
+"2027-01-26"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11723,7 +13304,8 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -11762,7 +13344,10 @@
 "parking": "총 20대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11800,7 +13385,10 @@
 "parking": "총 23대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11819,7 +13407,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11838,7 +13429,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11857,7 +13451,10 @@
 "parking": "총 6대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11895,7 +13492,10 @@
 "parking": "총 100대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11914,7 +13514,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11933,7 +13536,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11952,7 +13558,10 @@
 "parking": "총 11대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -11972,7 +13581,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25"
 ],
 "holiday_note": "",
 "detail": true,
@@ -11993,7 +13603,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12014,7 +13626,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12035,7 +13649,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12056,7 +13672,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12077,7 +13695,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12098,7 +13718,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12119,7 +13741,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-11"
+"2027-01-11",
+"2027-01-25",
+"2027-02-08"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12139,7 +13763,10 @@
 "parking": "총 10대",
 "hours": "09:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12158,7 +13785,10 @@
 "parking": "총 0대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12177,7 +13807,10 @@
 "parking": "총 4대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12196,7 +13829,10 @@
 "parking": "총 0대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12215,7 +13851,10 @@
 "parking": "총 6대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12234,7 +13873,10 @@
 "parking": "총 83대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12253,7 +13895,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12268,11 +13913,14 @@
 "address": "부산 해운대구 해운대로 1115 (송정동)노브랜드 부산송정점",
 "lat": 35.1848459733344,
 "lng": 129.201075669279,
-"phone": "051-701-8886",
+"phone": "02-380-5111",
 "parking": "총 12대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12291,7 +13939,10 @@
 "parking": "총 1000대",
 "hours": "10:30~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12310,7 +13961,10 @@
 "parking": "총 200대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12329,7 +13983,10 @@
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-11",
+"2027-01-25"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12349,7 +14006,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12370,7 +14028,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12391,7 +14051,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12411,7 +14073,10 @@
 "parking": "총 60대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12430,7 +14095,10 @@
 "parking": "총 75대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12450,7 +14118,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12471,7 +14141,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12492,7 +14164,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "휴점일은 지자체 상황에 따라 변동될 수 있습니다",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12512,7 +14186,10 @@
 "parking": "총 30대",
 "hours": "08:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12531,7 +14208,10 @@
 "parking": "총 38대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12550,7 +14230,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12569,7 +14252,10 @@
 "parking": "총 100대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12589,7 +14275,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12610,7 +14298,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12631,7 +14321,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12652,7 +14344,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12672,7 +14366,10 @@
 "parking": "총 80대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12691,7 +14388,10 @@
 "parking": "총 8대",
 "hours": "09:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12710,7 +14410,10 @@
 "parking": "총 45대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12729,7 +14432,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12748,7 +14454,10 @@
 "parking": "총 35대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12767,7 +14476,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12786,7 +14498,10 @@
 "parking": "총 9대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12805,7 +14520,10 @@
 "parking": "총 10대",
 "hours": "10:30~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12824,7 +14542,10 @@
 "parking": "총 60대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12839,11 +14560,14 @@
 "address": "전북특별자치도 전주시 덕진구 만성서로 78 (만성동)노브랜드 전주만성점",
 "lat": 35.8448400146118,
 "lng": 127.072590449634,
-"phone": "070-4154-7890",
+"phone": "02-380-5111",
 "parking": "총 28대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12858,11 +14582,14 @@
 "address": "전북특별자치도 전주시 덕진구 견훤로 173-1 (인후동1가)1층",
 "lat": 35.827044367347,
 "lng": 127.160065955113,
-"phone": "063-244-1007",
+"phone": "02-380-5111",
 "parking": "총 7대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12881,7 +14608,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12900,7 +14630,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12919,7 +14652,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -12939,7 +14675,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12960,7 +14697,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -12981,7 +14720,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24",
+"2027-02-14"
 ],
 "holiday_note": "",
 "detail": true,
@@ -13002,7 +14743,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27"
 ],
 "holiday_note": "",
 "detail": true,
@@ -13023,7 +14765,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-10"
+"2027-01-10",
+"2027-01-24"
 ],
 "holiday_note": "",
 "detail": true,
@@ -13044,7 +14787,9 @@
 "hours": "10:00~22:00",
 "closure_rule": "",
 "closures": [
-"2027-01-13"
+"2027-01-13",
+"2027-01-27",
+"2027-02-07"
 ],
 "holiday_note": "",
 "detail": true,
@@ -13064,7 +14809,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13083,7 +14831,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13102,7 +14853,10 @@
 "parking": "총 28대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13121,7 +14875,10 @@
 "parking": "총 0대",
 "hours": "10:00~23:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13140,7 +14897,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13155,11 +14915,14 @@
 "address": "강원특별자치도 강릉시 성덕포남로 74 (입암동)1층",
 "lat": 37.7612897512117,
 "lng": 128.917823871741,
-"phone": "033-653-7076",
+"phone": "02-380-5111",
 "parking": "총 50대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13178,7 +14941,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-03",
+"2027-01-17"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13197,7 +14963,10 @@
 "parking": "총 0대",
 "hours": "10:00~20:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-04",
+"2027-01-18"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13216,7 +14985,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13235,7 +15007,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13254,7 +15029,10 @@
 "parking": "총 57대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13273,7 +15051,10 @@
 "parking": "총 155대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13292,7 +15073,10 @@
 "parking": "총 null대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-13",
+"2027-01-27"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13311,7 +15095,10 @@
 "parking": "총 10대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13330,7 +15117,10 @@
 "parking": "총 0대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-10",
+"2027-01-24"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13350,7 +15140,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-08"
+"2027-01-08",
+"2027-01-23",
+"2027-02-12"
 ],
 "holiday_note": "",
 "detail": true,
@@ -13371,7 +15163,8 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-08"
+"2027-01-08",
+"2027-01-23"
 ],
 "holiday_note": "",
 "detail": true,
@@ -13392,7 +15185,9 @@
 "hours": "10:00~23:00",
 "closure_rule": "",
 "closures": [
-"2027-01-08"
+"2027-01-08",
+"2027-01-23",
+"2027-02-12"
 ],
 "holiday_note": "",
 "detail": true,
@@ -13408,11 +15203,14 @@
 "address": "제주특별자치도 서귀포시 장수로 72 (서홍동, 몰고랑식당)서홍동 1층",
 "lat": 33.2562474158758,
 "lng": 126.560236007051,
-"phone": "064-767-3977",
+"phone": "02-380-5111",
 "parking": "총 29대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-08",
+"2027-01-23"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13431,7 +15229,10 @@
 "parking": "총 32대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-08",
+"2027-01-23"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13450,7 +15251,10 @@
 "parking": "총 0대",
 "hours": "10:30~21:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-08",
+"2027-01-23"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
@@ -13465,11 +15269,14 @@
 "address": "제주특별자치도 제주시 일주서로 7426 (내도동)노브랜드 제주외도점",
 "lat": 33.4932039479121,
 "lng": 126.439952083001,
-"phone": "064-746-2586",
+"phone": "02-380-5111",
 "parking": "총 18대",
 "hours": "10:00~22:00",
 "closure_rule": "",
-"closures": [],
+"closures": [
+"2027-01-08",
+"2027-01-23"
+],
 "holiday_note": "",
 "detail": true,
 "state": "open",
